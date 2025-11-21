@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="formulario.php" method="post">
+    <h1>Formulario de Informacion</h1>
+    <fieldset>
+        <legend>Sus Datos</legend>
+        <p>
+        <label for="nombre-apellidos">Nombre y Apellidos:</label>
+        <input id="nombre-apellidos" type="text" maxlength="50" name="nombre-apellidos">
+        </p>
+        <p>
+         <label for="contrase">Contraseña:</label>
+        <input id="contrase" type="password" maxlength="8" name="contrase">
+        </p>
+        <p>
+         <label for="Usuario">Usuario:</label>
+        <input id="Usuario" type="text" disabled value="Anonimo" name="Usuario">
+        </p>
+        <p>Nivel:</p>
+        <p>
+        <input type="radio" name="nivel" id="Profesional"><label for="Profesional">Profesional</label>
+        </p>
+         <p>
+        <input type="radio" name="nivel" id="Avanzado"><label for="Avanzado">Avanzado</label>
+        </p>
+        <p>
+        <input type="radio" name="nivel" id="Principiante"><label for="Principiante">Principiante</label>
+        </p>
+
+    </fieldset>
+     <p>
+        <label for="Nacionalidad">Nacionalidad:</label>
+        <select name="Nacionalidad" id="Nacionalidad" multiple>
+        <option value="esp">España</option>
+        <option value="po">Portugal</option>
+        <option value="fr">Francia</option>
+        <option value="uk">Reino Unido</option>
+        </select>
+        </p>
+        <p>
+            <label for="Descripcion">Descripcion</label>
+        </p>
+        <p>
+            <textarea name="Descripcion" id="Descripcion" cols="40" rows="5"></textarea>
+        </p>
+        <p>
+            <input type="checkbox" name="leido" id="leido">
+            <label for="leido">Declaro haber leido la politica de proteccion de datos</label>
+        </p>
+         <p>
+            <input type="checkbox" name="leido" id="leido">
+            <label for="leido">Deseo recibir informacion sobre novedades y ofertas</label>
+        </p>
+        <p>
+            <label for="foto">Adjuntar foto</label>
+            <input type="file" name="foto" id="foto">
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Reiniciar Formulario"> 
+        </p>
+    </form>
+</body>
+</html>
